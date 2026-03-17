@@ -1,5 +1,3 @@
-/* eslint-disable svelte/no-navigation-without-resolve */
-/* eslint-disable svelte/no-navigation-without-resolve */
 <script>
 	import background from '$lib/assets/image.jpg';
 
