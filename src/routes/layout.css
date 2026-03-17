@@ -1,3 +1,14 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/typography';
+
+:root {
+	--page-bg: linear-gradient(160deg, #ecfeff 0%, #f8fafc 35%, #eef2ff 100%);
+}
+
+:global(body) {
+	margin: 0;
+	font-family: 'Trebuchet MS', 'Segoe UI', 'Tahoma', sans-serif;
+	background: var(--page-bg);
+	color: #0f172a;
+}
